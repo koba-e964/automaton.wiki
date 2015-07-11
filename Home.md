@@ -14,6 +14,12 @@ Currently, this repository includes:
 |complementation of NBA | not yet implemented |
 
 
+## References
+Algorithms in this repository are based on following papers:
+
+Synthesis of ABA: [Vardi, M. Y. (1996). An automata-theoretic approach to linear temporal logic. In Logics for concurrency (pp. 238-266). Springer Berlin Heidelberg. ](http://people.na.infn.it/~bene/TSV/LTL-readings/Vardi_automata-theoretic-and-LTL.pdf)
+
+
 ## Author
 Hiroki Kobayashi (silentkiddie-2014@yahoo.co.jp)
 
