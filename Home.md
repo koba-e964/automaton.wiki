@@ -1,6 +1,6 @@
 # Automaton
 
-This repository contains algorithms for operations of finite/infinite automaton.
+This repository contains algorithms for operations of finite/infinite automata.
 
 ## Functions
 Currently, this repository includes:
