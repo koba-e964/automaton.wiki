@@ -17,7 +17,7 @@ Currently, this repository includes:
 ## References
 Algorithms in this repository are based on following papers:
 
-Synthesis of ABA: [Vardi, M. Y. (1996). An automata-theoretic approach to linear temporal logic. In Logics for concurrency (pp. 238-266). Springer Berlin Heidelberg. ](http://people.na.infn.it/~bene/TSV/LTL-readings/Vardi_automata-theoretic-and-LTL.pdf)
+Synthesis of ABA: Vardi, M. Y. (1996). An automata-theoretic approach to linear temporal logic. In Logics for concurrency (pp. 238-266). Springer Berlin Heidelberg. 
 
 
 ## Author
