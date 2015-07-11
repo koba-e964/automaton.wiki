@@ -10,8 +10,8 @@ Currently, this repository includes:
 | NFA -> DFA | ok(tested) |
 | AFA -> NFA | ok(tested) |
 |synthesis(LTL -> ABA) | not tested |
-|ABA -> NFA | not yet implemented |
-|complementation of NFA | not yet implemented |
+|ABA -> NBA | not yet implemented |
+|complementation of NBA | not yet implemented |
 
 
 ## Author
