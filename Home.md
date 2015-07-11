@@ -9,7 +9,7 @@ Currently, this repository includes:
 | :-: | :-: |
 | NFA -> DFA | ok(tested) |
 | AFA -> NFA | ok(tested) |
-|syntesis(LTL -> ABA) | not tested |
+|synthesis(LTL -> ABA) | not tested |
 |ABA -> NFA | not yet implemented |
 |complementation of NFA | not yet implemented |
 
