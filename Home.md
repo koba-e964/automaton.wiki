@@ -2,6 +2,20 @@
 
 This repository contains algorithms for operations of finite/infinite automata.
 
+## How to run
+Running command
+```
+cabal configure
+cabal run
+```
+, the executable performs syntheses of automata from 3 LTL formulae:
+```
+G(p -> F q)
+(~p) U (X q)
+G(F p -> q)
+```
+(`~` means negation)
+
 ## Functions
 Currently, this repository includes:
 
