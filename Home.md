@@ -1,9 +1,9 @@
 # Automaton
 
-This repository contains algorithms for operations of finite/infinite automata.
+This repository contains algorithms for operations of finite/infinite automata written in Haskell.
 
 ## How to run
-Running command
+If you run command
 ```
 cabal configure
 cabal run
